@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Market Health Monitor</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uplot@1.6.30/dist/uPlot.min.css">
+<link rel="stylesheet" href="style.css?v=a5d7ee5f44">
+</head>
+<body>
+<header id="bar">
+  <span class="logo">MHM</span>
+  <form id="cmd" autocomplete="off"><span class="prompt">&gt;</span><input id="cmdin" placeholder="輸入代號後按 Enter，例如 NVDA" spellcheck="false"></form>
+  <nav>
+    <a href="#/" data-k="F1"><b>F1</b> 總覽</a>
+    <a href="#/screener" data-k="F2"><b>F2</b> 選股器</a>
+    <a href="#/sectors" data-k="F3"><b>F3</b> 產業</a>
+    <a href="#/calendar" data-k="F4"><b>F4</b> 事件</a>
+    <a href="#/smart" data-k="F5"><b>F5</b> 大戶動向</a>
+  </nav>
+  <span id="asof"></span>
+  <button id="lockbtn" hidden title="鎖定並忘記這台裝置的密碼">鎖定</button>
+</header>
+<main id="app"><div class="loading">LOADING…</div></main>
+<footer>健康分數為體檢指標（趨勢、估值、獲利動能、財務體質、風險，0–100，與同日全體或同產業比較），不是買賣建議；回測顯示僅獲利動能類有微弱預測力。資料：Yahoo Finance（價格、財報、預估）、證交所（三大法人）、集保中心（股權分散）、SEC 13F、美國眾議院申報；免費、未經審核，可能有誤。</footer>
+<script src="https://cdn.jsdelivr.net/npm/uplot@1.6.30/dist/uPlot.iife.min.js"></script>
+<script src="app.js?v=cdbae7e816"></script>
+</body>
+</html>
